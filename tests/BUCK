@@ -1,0 +1,3 @@
+load(":upstream.bzl", "register_tests")
+
+register_tests() if get_cell_name() == get_root_cell_name() else None
